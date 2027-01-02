@@ -1,7 +1,7 @@
 <a href="https://nick-project-1.vercel.app"><img src="assets/header.svg" width="100%" alt="A green CRT monitor. A line types itself: hi, I'm Nick. A pixel dino runs and jumps a cactus."></a>
 
 <p>
-  <a href="https://nick-project-1.vercel.app"><img src="assets/btn-portfolio.svg" height="40" alt="Portfolio"></a>
+  <a href="https://bynicknelson.com"><img src="assets/btn-portfolio.svg" height="40" alt="Portfolio"></a>
   <a href="https://dino-with-friends.nicknelsoon30.workers.dev"><img src="assets/btn-play.svg" height="40" alt="Play DINO with FRIENDS"></a>
   <a href="https://www.linkedin.com/in/nicknelsons"><img src="assets/btn-linkedin.svg" height="40" alt="LinkedIn"></a>
   <a href="mailto:nickknelsoon30@icloud.com"><img src="assets/btn-email.svg" height="40" alt="Email"></a>
