@@ -15,7 +15,7 @@ I like making things that feel like objects you could touch: a CRT that boots, a
 
 Off the clock I'm student staff at my campus's student affairs and career office, where I build the student services portal.
 
-Everything lives at [nick-project-1.vercel.app](https://nick-project-1.vercel.app).
+Everything lives at [bynicknelson.com](https://bynicknelson.com).
 
 <br clear="right"/>
 
