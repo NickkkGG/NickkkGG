@@ -29,10 +29,6 @@ The planet above is my portfolio. You can walk around it at **[bynicknelson.com]
 </p>
 
 <p>
-<a href="https://github.com/NickkkGG/dino-with-friends"><picture><source media="(max-width: 600px)" srcset="assets/btn-source-phone.webp"><img src="assets/btn-source.webp" width="33.3%" alt="Source code of DINO with FRIENDS"></picture></a>
-</p>
-
-<p>
 <a href="https://bynicknelson.com">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/nightshelf-phone.webp">
